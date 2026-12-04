@@ -273,29 +273,6 @@ agriculture-trend-analyzer/
 
 If the Power BI `.pbix` file becomes available later, it can be added in a dedicated `dashboard/` folder.
 
-## 🎓 Project Information
-
-| Detail | Information |
-|---|---|
-| Project title | Agriculture Trend Analyzer |
-| Project number | DA-11 |
-| Group | DivAGroup11 |
-| Course | Data Analytics |
-| Institution | Medicaps University – Datagami Skill Based Course |
-| Academic year | 2026–2027 |
-| Industry mentor | Mr. Rishabh Tripathi |
-| University mentor | Dr. Amrita Baid More |
-
-### Project Contributors
-
-| Student | Enrolment number |
-|---|---|
-| Anushka Sirotiya | MS23MS303009 |
-| Bhumi Agrawal | MS23MS303014 |
-| Shraddheya Patidar | MS23MS303051 |
-| Amit Kumar Sharma | MS23MS303005 |
-| Aman Patidar | MS24MS5010047 |
-
 ## 📝 Conclusion
 
 Agriculture Trend Analyzer demonstrates how data preparation, analytical calculations, and interactive business intelligence visualizations can be combined to explore agricultural performance.
