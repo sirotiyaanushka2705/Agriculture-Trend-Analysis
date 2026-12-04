@@ -128,7 +128,7 @@ The following screenshots are taken from the Power BI dashboard supplied with th
 
 ### 1. Agricultural Performance Overview
 
-![Agricultural performance overview dashboard](<img width="1690" height="931" alt="Dashboard" src="https://github.com/user-attachments/assets/fb1db45c-f1bb-451b-8775-abb9b6338618" />)
+![Agricultural performance overview dashboard](Dashboard.png)
 
 This view brings together the headline KPIs and historical performance analysis:
 
