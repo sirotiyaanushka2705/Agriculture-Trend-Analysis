@@ -144,7 +144,7 @@ This view brings together the headline KPIs and historical performance analysis:
 
 ### 2. Regional Performance and Growth Analysis
 
-![Regional performance and growth dashboard](<img width="731" height="402" alt="01" src="https://github.com/user-attachments/assets/7b951659-eabc-4be2-9442-c256bf8082e9" />)
+![Regional performance and growth dashboard](1.png)
 
 This view focuses on geographic comparisons and growth patterns:
 
